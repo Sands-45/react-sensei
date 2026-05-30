@@ -7,7 +7,7 @@
   "version": "0.1.13",
   "dependencies": {
     "apexcharts": "^3.25.0",
-    "axios": "^0.21.1",
+    "axios": "^0.32.0",
     "chartist": "^0.10.1",
     "moment": "^2.29.1",
     "polished": "^4.1.0",
